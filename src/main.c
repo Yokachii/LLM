@@ -7,22 +7,23 @@
 int main(int argc, char *argv[]) {
 
     if (argc<2) {
-        fprintf(stderr, "Usage: %s <dataset_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine>\n", argv[0]);
+        fprintf(stderr, "Usage: %s <dataset_path> <save_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine>\n", argv[0]);
         fprintf(stderr, "Example: %s ./datasets/corpus.txt 20 0.03 0.8 16 16 256 1 1 42\n", argv[0]);
         return 1;
     }
 
     char *filepath = argv[1];
+    char *savepath = argv[2];
 
-    int nb_epoques = (argc > 2) ? atoi(argv[2]) : 15;
-    float taux = (argc > 3) ? atof(argv[3]) : 0.03;
-    float train_ratio = (argc > 4) ? atof(argv[4]) : 0.8;
-    int N = (argc > 5) ? atoi(argv[5]) : 8;
-    int d = (argc > 6) ? atoi(argv[6]) : 10;
-    int H = (argc > 7) ? atoi(argv[7]) : 100;
-    int nb_couche_cache = (argc > 8) ? atoi(argv[8]) : 1;
-    int HumanOutput = (argc > 9) ? atoi(argv[9]) : 1;
-    unsigned int seed = (argc > 10) ? (unsigned int)strtoul(argv[10], NULL, 10) : (unsigned int)time(NULL);
+    int nb_epoques = (argc > 3) ? atoi(argv[3]) : 15;
+    float taux = (argc > 4) ? atof(argv[4]) : 0.03;
+    float train_ratio = (argc > 5) ? atof(argv[5]) : 0.8;
+    int N = (argc > 6) ? atoi(argv[6]) : 8;
+    int d = (argc > 7) ? atoi(argv[7]) : 10;
+    int H = (argc > 8) ? atoi(argv[8]) : 100;
+    int nb_couche_cache = (argc > 9) ? atoi(argv[9]) : 1;
+    int HumanOutput = (argc > 10) ? atoi(argv[10]) : 1;
+    unsigned int seed = (argc > 11) ? (unsigned int)strtoul(argv[11], NULL, 10) : (unsigned int)time(NULL);
     
 
     srand(seed);   // avant new_network, qui choisie les poids initiaux
@@ -62,8 +63,7 @@ int main(int argc, char *argv[]) {
 
 
     // Train
-    train_modele(m,tr,tt,nb_epoques,taux,"./modeles/best1.txt");
-    sauver_modele(m, "./modeles/final1.txt");
+    train_modele(m,tr,tt,nb_epoques,taux,savepath,20);
 
     printf("Texte généré après entrainement à 0.5 : ");
     generer(m,2500,0.5,tt->tok);

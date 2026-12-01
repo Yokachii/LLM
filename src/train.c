@@ -56,7 +56,7 @@ int main(int argc, char *argv[]) {
     printf("ln(V) = %.4f\n", log((double)voc->V));
 
     // Train
-    train_modele(m,tr,tt,nb_epoques,taux,model_path);
+    train_modele(m,tr,tt,nb_epoques,taux,model_path,20);
     sauver_modele(m, model_path);
 
     printf("Entrainement terminé et model sauvegardé à : %s",model_path);

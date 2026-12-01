@@ -35,6 +35,7 @@ typedef struct {
 } Texte;
 
 typedef struct {
+    char *name;
     int N;                  // taille du contexte
     Vocab *voc;             // Vocab (V, d, emb)
     Reseau *net;            // Reseau (Layers[0..L-2] : tanh ; Layers[L-1] : softmax)

@@ -1,19 +1,11 @@
 #include "../include/dataset.h"
 #include "../include/perceptron.h"
+#include "../include/file.h"
 #include <ctype.h>
 #include <stdlib.h>
 #include <string.h>
 #include <math.h>
 #include <stdio.h>
-
-long getFileSize(FILE* fp)
-{
-   long size = 0;
-   fseek(fp, 0, SEEK_END);
-   size = ftell(fp);
-   fseek(fp, 0, SEEK_SET);
-   return size;
-}
 
 void free_text(Texte *t){
     if (t == NULL) return;
@@ -200,12 +192,6 @@ void split_texte(Texte *t, Texte **train, Texte **test, float ratio){
 
     *train = NULL;
     *test = NULL;
-
-    // if (t == NULL || t->n < 0 || (t->n > 0 && t->tok == NULL) ||
-    //     !isfinite(ratio) || ratio < 0.0f || ratio > 1.0f) {
-    //     fprintf(stderr, "Erreur : texte ou ratio invalide pour split_texte\n");
-    //     return;
-    // }
 
     int nTrain = (int)(t->n * ratio);
     int nTest = t->n - nTrain;
