@@ -1,0 +1,12 @@
+02/12/2026 15:19:26/:epoque 0 / 1 ; i : 143664 / 2873282 ; lr=0.00300 perte train=2.1999 val=2.1920 perplexite val=8.95 ; best=2.1920 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 15:30:13/:epoque 0 / 1 ; i : 287328 / 2873282 ; lr=0.00298 perte train=2.0370 val=2.0143 perplexite val=7.50 ; best=2.0143 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 15:39:55/:epoque 0 / 1 ; i : 430992 / 2873282 ; lr=0.00296 perte train=1.9772 val=1.9599 perplexite val=7.10 ; best=1.9599 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 15:50:10/:epoque 0 / 1 ; i : 574656 / 2873282 ; lr=0.00293 perte train=1.9350 val=1.9221 perplexite val=6.84 ; best=1.9221 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 15:59:42/:epoque 0 / 1 ; i : 718320 / 2873282 ; lr=0.00289 perte train=1.8410 val=1.8228 perplexite val=6.19 ; best=1.8228 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 16:09:02/:epoque 0 / 1 ; i : 861984 / 2873282 ; lr=0.00284 perte train=1.8322 val=1.8234 perplexite val=6.19 ; best=1.8228 []
+

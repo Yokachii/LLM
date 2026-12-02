@@ -57,10 +57,6 @@ int main(int argc, char *argv[]) {
         isFreed=1;
     }
 
-    // Valeurs initiales du modèle :
-    printf("perte initiale val = %.4f\n", calc_perte(m, tt, 1));
-    printf("ln(V) = %.4f\n", log((double)voc->V));
-
     // Train
     train_modele(m,tr,tt,nb_epoques,taux,savepath,20);
 
