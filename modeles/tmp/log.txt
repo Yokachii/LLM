@@ -1,0 +1,201 @@
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 0 / 9714 ; lr=0.0060 perte train=2.5845 val=2.5846 perplexite val=13.26
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 485 / 9714 ; lr=0.0060 perte train=0.8499 val=0.8501 perplexite val=2.34
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 970 / 9714 ; lr=0.0060 perte train=0.2662 val=0.2662 perplexite val=1.31
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 1455 / 9714 ; lr=0.0060 perte train=0.1269 val=0.1269 perplexite val=1.14
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 1940 / 9714 ; lr=0.0060 perte train=0.0784 val=0.0784 perplexite val=1.08
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 2425 / 9714 ; lr=0.0060 perte train=0.0556 val=0.0556 perplexite val=1.06
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 2910 / 9714 ; lr=0.0060 perte train=0.0430 val=0.0430 perplexite val=1.04
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 3395 / 9714 ; lr=0.0060 perte train=0.0344 val=0.0344 perplexite val=1.03
+
+
+01/12/2026 15:51:36/:epoque 0 / 2 ; i : 3880 / 9714 ; lr=0.0060 perte train=0.0286 val=0.0286 perplexite val=1.03
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 4365 / 9714 ; lr=0.0060 perte train=0.0244 val=0.0244 perplexite val=1.02
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 4850 / 9714 ; lr=0.0060 perte train=0.0212 val=0.0212 perplexite val=1.02
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 5335 / 9714 ; lr=0.0060 perte train=0.0187 val=0.0187 perplexite val=1.02
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 5820 / 9714 ; lr=0.0060 perte train=0.0167 val=0.0167 perplexite val=1.02
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 6305 / 9714 ; lr=0.0060 perte train=0.0151 val=0.0151 perplexite val=1.02
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 6790 / 9714 ; lr=0.0060 perte train=0.0138 val=0.0138 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 7275 / 9714 ; lr=0.0060 perte train=0.0126 val=0.0126 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 7760 / 9714 ; lr=0.0060 perte train=0.0117 val=0.0117 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 8245 / 9714 ; lr=0.0060 perte train=0.0108 val=0.0108 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 8730 / 9714 ; lr=0.0060 perte train=0.0101 val=0.0101 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 9215 / 9714 ; lr=0.0060 perte train=0.0094 val=0.0094 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; i : 9700 / 9714 ; lr=0.0060 perte train=0.0089 val=0.0089 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 0 / 2 ; lr=0.0060 perte train=0.0088 val=0.0088 perplexite val=1.01
+
+
+bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bo
+01/12/2026 15:51:37/:epoque 1 / 2 ; i : 0 / 9714 ; lr=0.0030 perte train=0.0088 val=0.0088 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 1 / 2 ; i : 485 / 9714 ; lr=0.0030 perte train=0.0086 val=0.0086 perplexite val=1.01
+
+
+01/12/2026 15:51:37/:epoque 1 / 2 ; i : 970 / 9714 ; lr=0.0030 perte train=0.0083 val=0.0083 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 1455 / 9714 ; lr=0.0030 perte train=0.0081 val=0.0081 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 1940 / 9714 ; lr=0.0030 perte train=0.0079 val=0.0079 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 2425 / 9714 ; lr=0.0030 perte train=0.0077 val=0.0077 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 2910 / 9714 ; lr=0.0030 perte train=0.0075 val=0.0075 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 3395 / 9714 ; lr=0.0030 perte train=0.0073 val=0.0073 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 3880 / 9714 ; lr=0.0030 perte train=0.0071 val=0.0071 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 4365 / 9714 ; lr=0.0030 perte train=0.0069 val=0.0069 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 4850 / 9714 ; lr=0.0030 perte train=0.0068 val=0.0068 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 5335 / 9714 ; lr=0.0030 perte train=0.0066 val=0.0066 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 5820 / 9714 ; lr=0.0030 perte train=0.0065 val=0.0065 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 6305 / 9714 ; lr=0.0030 perte train=0.0063 val=0.0063 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 6790 / 9714 ; lr=0.0030 perte train=0.0062 val=0.0062 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 7275 / 9714 ; lr=0.0030 perte train=0.0060 val=0.0060 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 7760 / 9714 ; lr=0.0030 perte train=0.0059 val=0.0059 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 8245 / 9714 ; lr=0.0030 perte train=0.0058 val=0.0058 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 8730 / 9714 ; lr=0.0030 perte train=0.0057 val=0.0057 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 9215 / 9714 ; lr=0.0030 perte train=0.0056 val=0.0056 perplexite val=1.01
+
+
+01/12/2026 15:51:38/:epoque 1 / 2 ; i : 9700 / 9714 ; lr=0.0030 perte train=0.0055 val=0.0055 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 1 / 2 ; lr=0.0030 perte train=0.0054 val=0.0054 perplexite val=1.01
+
+
+bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bo
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 0 / 9714 ; lr=0.0020 perte train=0.0054 val=0.0054 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 485 / 9714 ; lr=0.0020 perte train=0.0054 val=0.0054 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 970 / 9714 ; lr=0.0020 perte train=0.0053 val=0.0053 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 1455 / 9714 ; lr=0.0020 perte train=0.0052 val=0.0052 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 1940 / 9714 ; lr=0.0020 perte train=0.0052 val=0.0052 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 2425 / 9714 ; lr=0.0020 perte train=0.0051 val=0.0051 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 2910 / 9714 ; lr=0.0020 perte train=0.0051 val=0.0051 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 3395 / 9714 ; lr=0.0020 perte train=0.0050 val=0.0050 perplexite val=1.01
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 3880 / 9714 ; lr=0.0020 perte train=0.0049 val=0.0049 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 4365 / 9714 ; lr=0.0020 perte train=0.0049 val=0.0049 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 4850 / 9714 ; lr=0.0020 perte train=0.0048 val=0.0048 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 5335 / 9714 ; lr=0.0020 perte train=0.0048 val=0.0048 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 5820 / 9714 ; lr=0.0020 perte train=0.0047 val=0.0047 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 6305 / 9714 ; lr=0.0020 perte train=0.0047 val=0.0047 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 6790 / 9714 ; lr=0.0020 perte train=0.0046 val=0.0046 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 7275 / 9714 ; lr=0.0020 perte train=0.0046 val=0.0046 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 7760 / 9714 ; lr=0.0020 perte train=0.0045 val=0.0045 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 8245 / 9714 ; lr=0.0020 perte train=0.0045 val=0.0045 perplexite val=1.00
+
+
+01/12/2026 15:51:39/:epoque 2 / 2 ; i : 8730 / 9714 ; lr=0.0020 perte train=0.0044 val=0.0044 perplexite val=1.00
+
+
+01/12/2026 15:51:40/:epoque 2 / 2 ; i : 9215 / 9714 ; lr=0.0020 perte train=0.0044 val=0.0044 perplexite val=1.00
+
+
+01/12/2026 15:51:40/:epoque 2 / 2 ; i : 9700 / 9714 ; lr=0.0020 perte train=0.0043 val=0.0043 perplexite val=1.00
+
+
+01/12/2026 15:51:40/:epoque 2 / 2 ; lr=0.0020 perte train=0.0043 val=0.0043 perplexite val=1.00
+
+
+bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bonjour le monde. bo

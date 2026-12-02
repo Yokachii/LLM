@@ -6,20 +6,26 @@
 
 int main(int argc, char *argv[]) {
 
-    if (argc<3) {
-        fprintf(stderr, "Usage: %s <modele_path> <text_path> <nb_epoques> <learning_rate_base> <train_ratio> <HumanOutput> <graine>\n", argv[0]);
-        fprintf(stderr, "Example: %s ./modeles/main1.txt ./datasets/full.txt 20 0.04 0.8 1 725462\n", argv[0]);
+    if (argc<4) {
+        fprintf(stderr, "Usage: %s <modele_path> <text_path> <save_path> <nb_epoques> <learning_rate_base> <train_ratio> <HumanOutput> <graine>\n", argv[0]);
+        fprintf(stderr, "Example: %s ./modeles/Second/best.txt ./datasets/full.txt ./modeles/Second 20 0.04 0.8 1 725462\n", argv[0]);
         return 1;
     }
 
     char *model_path = argv[1];
     char *text_path = argv[2];
+    char *savepath = argv[3];
 
-    int nb_epoques = (argc > 3) ? atoi(argv[3]) : 10;
-    float taux = (argc > 4) ? atof(argv[4]) : 0.03;
-    float train_ratio = (argc > 5) ? atof(argv[5]) : 0.8;
-    int HumanOutput = (argc > 6) ? atoi(argv[6]) : 1;
-    unsigned int seed = (argc > 7) ? (unsigned int)strtoul(argv[7], NULL, 10) : (unsigned int)time(NULL);
+    char best_path[512], last_path[512], log_path[512];
+    snprintf(best_path, sizeof best_path, "%s/best.txt", savepath);
+    snprintf(last_path, sizeof last_path, "%s/last.txt", savepath);
+    snprintf(log_path,  sizeof log_path,  "%s/log.txt", savepath);
+
+    int nb_epoques = (argc > 4) ? atoi(argv[4]) : 10;
+    float taux = (argc > 5) ? atof(argv[5]) : 0.03;
+    float train_ratio = (argc > 6) ? atof(argv[6]) : 0.8;
+    int HumanOutput = (argc > 7) ? atoi(argv[7]) : 1;
+    unsigned int seed = (argc > 8) ? (unsigned int)strtoul(argv[8], NULL, 10) : (unsigned int)time(NULL);
     
     srand(seed);
     if(HumanOutput==1) printf("Graine : %u\n", seed);
@@ -56,10 +62,7 @@ int main(int argc, char *argv[]) {
     printf("ln(V) = %.4f\n", log((double)voc->V));
 
     // Train
-    train_modele(m,tr,tt,nb_epoques,taux,model_path,20);
-    sauver_modele(m, model_path);
-
-    printf("Entrainement terminé et model sauvegardé à : %s",model_path);
+    train_modele(m,tr,tt,nb_epoques,taux,savepath,20);
 
 
     if(isFreed==0){

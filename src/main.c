@@ -6,7 +6,7 @@
 
 int main(int argc, char *argv[]) {
 
-    if (argc<2) {
+    if (argc<3) {
         fprintf(stderr, "Usage: %s <dataset_path> <save_path> <nb_epoques> <learning_rate> <train_ratio> <N> <d> <H> <couches_cache> <HumanOutput> <graine>\n", argv[0]);
         fprintf(stderr, "Example: %s ./datasets/corpus.txt 20 0.03 0.8 16 16 256 1 1 42\n", argv[0]);
         return 1;
@@ -40,7 +40,12 @@ int main(int argc, char *argv[]) {
     Modele *m = new_modele(N,voc,n);
     Texte *tr, *tt;
 
-    sauver_modele(m, "./modeles/main1.txt");
+    char best_path[512], last_path[512], log_path[512];
+    snprintf(best_path, sizeof best_path, "%s/best.txt", savepath);
+    snprintf(last_path, sizeof last_path, "%s/last.txt", savepath);
+    snprintf(log_path,  sizeof log_path,  "%s/log.txt", savepath);
+
+    sauver_modele(m, last_path);
     
     split_texte(text_l,&tr,&tt,train_ratio);
 
@@ -56,31 +61,8 @@ int main(int argc, char *argv[]) {
     printf("perte initiale val = %.4f\n", calc_perte(m, tt, 1));
     printf("ln(V) = %.4f\n", log((double)voc->V));
 
-    // Création initiale : 
-    printf("Texte généré avant entrainement : ");
-    generer(m,35,0.5,tt->tok);
-    printf("\n\n");
-
-
     // Train
     train_modele(m,tr,tt,nb_epoques,taux,savepath,20);
-
-    printf("Texte généré après entrainement à 0.5 : ");
-    generer(m,2500,0.5,tt->tok);
-    printf("\n\n");
-
-    printf("Texte généré après entrainement à 0.8: ");
-    generer(m,2500,0.8,tt->tok);
-    printf("\n\n");
-
-    printf("Texte généré après entrainement à 0.3 : ");
-    generer(m,2500,0.3,tt->tok);
-    printf("\n\n");
-
-    printf("Texte généré après entrainement à 1 : ");
-    generer(m,2500,0.3,tt->tok);
-    printf("\n\n");
-
 
     if(isFreed==0){
         free_text(tt);

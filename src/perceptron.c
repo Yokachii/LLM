@@ -257,6 +257,31 @@ void generer(Modele *m, int longueur, float temperature, const int *amorce){
     free(ctx); free(q);
 }
 
+void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FILE *o){
+    int N = m->N, V = m->voc->V;
+    int *ctx = malloc(N * sizeof(int));
+    double *q = malloc(V * sizeof(double));
+
+    // Création du ctx initial
+    for (int i = 0; i < N; i++) { ctx[i] = amorce[i]; fprintf(o,"%c",m->voc->dic_inv[ctx[i]]); }
+
+    for (int s = 0; s < longueur; s++) {
+        float *p = forward_modele(m, ctx);
+        double somme = 0;
+        for (int k = 0; k < V; k++) { q[k] = pow(p[k], 1.0 / temperature); somme += q[k]; }
+        double r = ((double)rand() / RAND_MAX) * somme, cumul = 0;
+        int c = V - 1;
+        for (int k = 0; k < V; k++) { cumul += q[k]; if (r <= cumul) { c = k; break; } }
+        fprintf(o,"%c",m->voc->dic_inv[c]);                    // indice -> caractère
+        for (int i = 0; i < N - 1; i++) ctx[i] = ctx[i + 1];   // la fenêtre glisse
+        ctx[N - 1] = c;
+    }
+
+
+    fprintf(o,"\n");
+    free(ctx); free(q);
+}
+
 void   update_modele(Modele *m, int *ctx, int cible) {
     Reseau *net = m->net;
     int L = net->nb_layer, N = m->N, d = m->voc->d;
@@ -316,9 +341,9 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     char best_path[512], last_path[512], log_path[512];
     snprintf(best_path, sizeof best_path, "%s/best.txt", savepath);
     snprintf(last_path, sizeof last_path, "%s/last.txt", savepath);
-    snprintf(log_path,  sizeof log_path,  "%s/train.txt", savepath);
+    snprintf(log_path,  sizeof log_path,  "%s/log.txt", savepath);
 
-    FILE *log_file = fopen(log_path,"wb");
+    FILE *log_file = fopen(log_path,"ab");
 
     m->nbTraining=m->nbTraining+1;
     m->version=m->version+0.1;
@@ -329,8 +354,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     int *pos = malloc(ni * sizeof(int));
     for (int i = 0; i < ni; i++) pos[i] = N + i;
 
-    float meilleure = 1e30f;
-    int meilleure_epoque = -1;
+    float meilleure = calc_perte(m, val, 1);
 
     int epoques_initial = m->nbEpoque;
     int maxEpoques = epoques + m->nbEpoque;
@@ -348,31 +372,42 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
         }
         for (int i = 0; i < ni; i++) {
             int t = pos[i];
+
             if(i%modDisplayNi == 0){
-                // LOG
+                float perte_train = calc_perte(m, train, 10);
+                float perte_val = calc_perte(m, val, 10);
+                float perplexite_val = expf(perte_val);
+                writelog(log_file,m->name);
+                fprintf(log_file,"epoque %d / %d ; i : %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n\n\n",e,maxEpoques - 1,i,ni, lr, perte_train, perte_val, perplexite_val);
+                fflush(log_file);
+
+                if((perte_val < meilleure)){
+                    meilleure = perte_val;
+                    sauver_modele(m, best_path);
+                    fprintf(log_file,"Nouvelle version sauvegardé dans ->best.txt");
+                }
             }
+
             update_modele(m, train->tok + t - N, train->tok[t]);
         }
+
+        m->nbEpoque=m->nbEpoque+1;
 
         float perte_train = calc_perte(m, train, 1);
         float perte_val = calc_perte(m, val, 1);
         float perplexite_val = expf(perte_val);
-        printf("epoque %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n",e,maxEpoques - 1, lr, perte_train, perte_val, perplexite_val);
         writelog(log_file,m->name);
-        fprintf(log_file,"epoque %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n",e,maxEpoques - 1, lr, perte_train, perte_val, perplexite_val);
-        
-        generer(m,500,0.5,val->tok);
-        printf("\n\n");
-        fflush(stdout);
+        fprintf(log_file,"epoque %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n\n\n",e,maxEpoques - 1, lr, perte_train, perte_val, perplexite_val);
+        fflush(log_file);
+        generer_f(m,500,0.5,val->tok,log_file);
 
-        m->nbEpoque=m->nbEpoque+1;
-
-        if(best_path != NULL && (perte_val < meilleure || meilleure_epoque==-1)){
+        if((perte_val < meilleure)){
             meilleure = perte_val;
-            meilleure_epoque = e;
             sauver_modele(m, best_path);
         }
+
     }
+
     free(pos);
 }
 
