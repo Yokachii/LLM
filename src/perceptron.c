@@ -7,6 +7,7 @@
 #include <errno.h>
 #include <sys/stat.h>
 
+
 void softmax(float *z, int n){
     float m = z[0];
     for (int i = 1; i < n; i++) if (z[i] > m) m = z[i];     // plus grand logit
@@ -345,6 +346,14 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
 
     FILE *log_file = fopen(log_path,"ab");
 
+    // Réglages
+    const int   VSTRIDE        = 10;     // sous-échantillon fixe de val pour toutes les décisions
+    const float TOL_ROLLBACK   = 0.01f;  // retour au meilleur si val > best * (1 + tol)
+    const float DECAY_ROLLBACK = 0.7f;   // lr *= 0.7 après un retour
+    const int   PATIENCE       = 3;      // contrôles sans amélioration avant de baisser le lr
+    const float DECAY_PLATEAU  = 0.5f;
+
+
     m->nbTraining=m->nbTraining+1;
     m->version=m->version+0.1;
 
@@ -362,33 +371,74 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
     printf("%d epoques\n",epoques);
 
     for (int e = epoques_initial; e < maxEpoques; e++) {
-        float lr = taux0 / (1.0f + 3.0f * (e) / maxEpoques);  // Decroissance du taux
-        printf("lr : %f\n",lr);
-        for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
+        const int VSTRIDE = 10;
+        float meilleure = calc_perte(m, val, VSTRIDE);   // même sous-échantillon que les contrôles
+        long total = (long)epoques * ni, step = 0;
+        float lr = taux0, lr_scale = 1.0f;
+        int sans_amelio = 0;
 
         for (int i = ni - 1; i > 0; i--) {                // Fisher-Yates
             int j = rand() % (i + 1);
             int tmp = pos[i]; pos[i] = pos[j]; pos[j] = tmp;
         }
-        for (int i = 0; i < ni; i++) {
+        for (int i = 0; i < ni; i++, step++) {
+            lr = lr_scale * taux0 / (1.0f + 3.0f * (float)step / (float)total);
+            for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
+
             int t = pos[i];
-
-            if(i%modDisplayNi == 0){
-                float perte_train = calc_perte(m, train, 10);
-                float perte_val = calc_perte(m, val, 10);
-                float perplexite_val = expf(perte_val);
-                writelog(log_file,m->name);
-                fprintf(log_file,"epoque %d / %d ; i : %d / %d ; lr=%.4f perte train=%.4f val=%.4f perplexite val=%.2f\n\n\n",e,maxEpoques - 1,i,ni, lr, perte_train, perte_val, perplexite_val);
-                fflush(log_file);
-
-                if((perte_val < meilleure)){
-                    meilleure = perte_val;
-                    sauver_modele(m, best_path);
-                    fprintf(log_file,"Nouvelle version sauvegardé dans ->best.txt");
-                }
-            }
-
             update_modele(m, train->tok + t - N, train->tok[t]);
+
+            if ((i + 1) % modDisplayNi == 0 || i == ni - 1) {
+                if (i == ni - 1) m->nbEpoque = m->nbEpoque + 1;
+                float perte_train = calc_perte(m, train, 20);
+                float perte_val   = calc_perte(m, val, VSTRIDE);
+                const char *evt = "";
+
+                if (perte_val < meilleure) {
+                    meilleure = perte_val;
+                    sans_amelio = 0;
+                    sauver_modele(m, best_path);
+                    evt = "NOUVEAU MEILLEUR -> best.txt";
+
+                } else if (perte_val > meilleure * (1.0f + TOL_ROLLBACK)) {
+                    // RETOUR au meilleur modèle : on relit best.txt dans un modèle temporaire
+                    Modele *b = charger_modele(best_path);
+                    if (b != NULL) {
+                        for (int l = 0; l < m->net->nb_layer; l++) {
+                            Couche *c = m->net->Layers[l], *cb = b->net->Layers[l];
+                            for (int j = 0; j < c->nb_neuronnes; j++) {
+                                memcpy(c->poids[j], cb->poids[j], c->dim * sizeof(float));
+                                c->b[j] = cb->b[j];
+                            }
+                        }
+                        for (int k = 0; k < m->voc->V; k++)
+                            memcpy(m->voc->emb[k], b->voc->emb[k], m->voc->d * sizeof(float));
+
+                        Reseau *bn = b->net; Vocab *bv = b->voc;
+                        free_modele(b); free_network(bn); free_vocab(bv);
+
+                        lr_scale *= DECAY_ROLLBACK;
+                        evt = "ROLLBACK -> retour au meilleur modele, lr reduit";
+                    } else {
+                        evt = "ROLLBACK impossible (best.txt illisible)";
+                    }
+                    sans_amelio = 0;
+
+                } else if (++sans_amelio >= PATIENCE) {
+                    lr_scale *= DECAY_PLATEAU;
+                    sans_amelio = 0;
+                    evt = "plateau -> lr reduit";
+                }
+
+                sauver_modele(m, last_path);              // état courant (après rollback éventuel)
+
+                writelog(log_file, m->name);
+                fprintf(log_file, "epoque %d / %d ; i : %d / %d ; lr=%.5f perte train=%.4f val=%.4f perplexite val=%.2f ; best=%.4f [%s]\n\n",
+                        e, maxEpoques - 1, i + 1, ni, lr, perte_train, perte_val, expf(perte_val), meilleure, evt);
+                fflush(log_file);
+                printf("e=%d %d/%d val=%.4f best=%.4f %s\n", e, i + 1, ni, perte_val, meilleure, evt);
+                fflush(stdout);
+            }
         }
 
         m->nbEpoque=m->nbEpoque+1;

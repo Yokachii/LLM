@@ -25,3 +25,48 @@
 02/12/2026 08:52:51/(null):epoque 0 / 19 ; i : 143664 / 2873298 ; lr=0.0060 perte train=1.8855 val=1.8665 perplexite val=6.47
 
 
+Nouvelle version sauvegardé dans ->best.txt02/12/2026 09:00:07/(null):epoque 0 / 19 ; i : 287328 / 2873298 ; lr=0.0060 perte train=1.8739 val=1.8639 perplexite val=6.45
+
+
+Nouvelle version sauvegardé dans ->best.txt02/12/2026 09:06:50/(null):epoque 0 / 19 ; i : 430992 / 2873298 ; lr=0.0060 perte train=1.8806 val=1.8661 perplexite val=6.46
+
+
+02/12/2026 09:13:45/(null):epoque 0 / 19 ; i : 574656 / 2873298 ; lr=0.0060 perte train=1.8734 val=1.8682 perplexite val=6.48
+
+
+02/12/2026 09:20:55/(null):epoque 0 / 19 ; i : 718320 / 2873298 ; lr=0.0060 perte train=1.8856 val=1.8725 perplexite val=6.50
+
+
+02/12/2026 09:27:52/(null):epoque 0 / 19 ; i : 861984 / 2873298 ; lr=0.0060 perte train=1.8473 val=1.8400 perplexite val=6.30
+
+
+Nouvelle version sauvegardé dans ->best.txt02/12/2026 09:34:24/(null):epoque 0 / 19 ; i : 1005648 / 2873298 ; lr=0.0060 perte train=1.8581 val=1.8544 perplexite val=6.39
+
+
+02/12/2026 09:41:20/(null):epoque 0 / 19 ; i : 1149312 / 2873298 ; lr=0.0060 perte train=1.8540 val=1.8454 perplexite val=6.33
+
+
+02/12/2026 09:48:53/(null):epoque 0 / 19 ; i : 1292976 / 2873298 ; lr=0.0060 perte train=1.8447 val=1.8300 perplexite val=6.23
+
+
+Nouvelle version sauvegardé dans ->best.txt02/12/2026 09:55:57/(null):epoque 0 / 19 ; i : 1436640 / 2873298 ; lr=0.0060 perte train=1.8487 val=1.8350 perplexite val=6.26
+
+
+02/12/2026 10:02:35/(null):epoque 0 / 19 ; i : 1580304 / 2873298 ; lr=0.0060 perte train=1.8413 val=1.8434 perplexite val=6.32
+
+
+02/12/2026 10:09:42/(null):epoque 0 / 19 ; i : 1723968 / 2873298 ; lr=0.0060 perte train=1.8447 val=1.8435 perplexite val=6.32
+
+
+02/12/2026 10:17:01/(null):epoque 0 / 19 ; i : 1867632 / 2873298 ; lr=0.0060 perte train=1.8507 val=1.8519 perplexite val=6.37
+
+
+02/12/2026 10:24:02/(null):epoque 0 / 19 ; i : 2011296 / 2873298 ; lr=0.0060 perte train=1.8642 val=1.8697 perplexite val=6.49
+
+
+02/12/2026 10:31:21/(null):epoque 0 / 19 ; i : 2154960 / 2873298 ; lr=0.0060 perte train=1.8757 val=1.8824 perplexite val=6.57
+
+
+02/12/2026 10:38:41/(null):epoque 0 / 19 ; i : 2298624 / 2873298 ; lr=0.0060 perte train=1.9118 val=1.8993 perplexite val=6.68
+
+
