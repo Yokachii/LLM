@@ -65,8 +65,8 @@ int sauver_modele(const Modele *m, char *chemin){
 
         fprintf(file, "Couche %d : %d;%d;%f;%d;(",i,c->act,c->dim,c->taux,c->nb_neuronnes);
         for(int i = 0; i<c->nb_neuronnes;i++){
-            if(i==0) fprintf(file,"%f",c->b[i]);
-            else fprintf(file,",%f",c->b[i]);
+            if(i==0) fprintf(file,"%.8g",c->b[i]);
+            else fprintf(file,",%.8g",c->b[i]);
         }
         fprintf(file,");(");
         for(int i = 0; i<c->nb_neuronnes;i++){
@@ -74,8 +74,8 @@ int sauver_modele(const Modele *m, char *chemin){
             else fprintf(file,",{");
             
             for(int j = 0; j<dim; j++){
-                if(j==0) fprintf(file,"%f",c->poids[i][j]);
-                else fprintf(file,",%f",c->poids[i][j]);
+                if(j==0) fprintf(file,"%.8g",c->poids[i][j]);
+                else fprintf(file,",%.8g",c->poids[i][j]);
             }
 
             fprintf(file,"}");
@@ -97,8 +97,8 @@ int sauver_modele(const Modele *m, char *chemin){
         
         for(int j = 0; j<voc->d; j++){
             float value = voc->emb[i][j];
-            if(j==0) fprintf(file,"%f",value);
-            else fprintf(file,",%f",value);
+            if(j==0) fprintf(file,"%.8g",value);
+            else fprintf(file,",%.8g",value);
         }
 
         fprintf(file,"}");
@@ -689,6 +689,7 @@ Modele *charger_modele(const char *chemin){
     }
 
     m->N = N;
+    m->name = calloc(1024, 1);
     m->voc = voc;
     m->net = net;
     m->nbEpoque = nbEpoque;

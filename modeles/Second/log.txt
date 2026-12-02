@@ -70,3 +70,27 @@ Nouvelle version sauvegardé dans ->best.txt02/12/2026 09:55:57/(null):epoque 0 
 02/12/2026 10:38:41/(null):epoque 0 / 19 ; i : 2298624 / 2873298 ; lr=0.0060 perte train=1.9118 val=1.8993 perplexite val=6.68
 
 
+02/12/2026 11:12:41/(null):epoque 0 / 2 ; i : 143664 / 2873298 ; lr=0.00381 perte train=1.6898 val=1.6922 perplexite val=5.43 ; best=1.6922 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 11:17:49/(null):epoque 0 / 2 ; i : 287328 / 2873298 ; lr=0.00364 perte train=1.7017 val=1.6995 perplexite val=5.47 ; best=1.6922 []
+
+02/12/2026 11:22:47/(null):epoque 0 / 2 ; i : 430992 / 2873298 ; lr=0.00348 perte train=1.6621 val=1.6662 perplexite val=5.29 ; best=1.6662 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 11:27:42/(null):epoque 0 / 2 ; i : 574656 / 2873298 ; lr=0.00333 perte train=1.6452 val=1.6562 perplexite val=5.24 ; best=1.6562 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 13:45:43/(null):epoque 0 / 2 ; i : 718320 / 2873298 ; lr=0.00320 perte train=1.6299 val=1.6479 perplexite val=5.20 ; best=1.6479 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 13:52:37/(null):epoque 0 / 2 ; i : 861984 / 2873298 ; lr=0.00308 perte train=1.5981 val=1.6140 perplexite val=5.02 ; best=1.6140 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 13:59:27/(null):epoque 0 / 2 ; i : 1005648 / 2873298 ; lr=0.00296 perte train=1.6005 val=1.6170 perplexite val=5.04 ; best=1.6140 []
+
+02/12/2026 14:06:43/(null):epoque 0 / 2 ; i : 1149312 / 2873298 ; lr=0.00286 perte train=1.5844 val=1.5980 perplexite val=4.94 ; best=1.5980 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 14:14:15/(null):epoque 0 / 2 ; i : 1292976 / 2873298 ; lr=0.00276 perte train=1.5820 val=1.6005 perplexite val=4.96 ; best=1.5980 []
+
+02/12/2026 14:24:10/:epoque 0 / 2 ; i : 143664 / 2873298 ; lr=0.00400 perte train=1.6339 val=1.6481 perplexite val=5.20 ; best=1.5980 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+02/12/2026 14:27:14/:epoque 0 / 2 ; i : 143664 / 2873298 ; lr=0.00200 perte train=1.5290 val=1.5488 perplexite val=4.71 ; best=1.5488 [NOUVEAU MEILLEUR -> best.txt]
+
+02/12/2026 14:28:24/:epoque 0 / 2 ; i : 287328 / 2873298 ; lr=0.00199 perte train=1.5407 val=1.5590 perplexite val=4.75 ; best=1.5488 []
+

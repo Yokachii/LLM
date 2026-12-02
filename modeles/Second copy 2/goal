@@ -1,0 +1,1 @@
+./perceptron ./datasets/full.txt 20 0.006 0.9 16 24 512 1 1 42

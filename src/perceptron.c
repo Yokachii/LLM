@@ -61,6 +61,7 @@ void free_modele(Modele *m){
     free(m->delta);
     free(m->x);
     free(m->dx);
+    free(m->name);
     free(m);          // ne libère ni voc ni net
 }
 
@@ -283,7 +284,7 @@ void generer_f(Modele *m, int longueur, float temperature, const int *amorce, FI
     free(ctx); free(q);
 }
 
-void   update_modele(Modele *m, int *ctx, int cible) {
+void update_modele(Modele *m, int *ctx, int cible) {
     Reseau *net = m->net;
     int L = net->nb_layer, N = m->N, d = m->voc->d;
     float *p = forward_modele(m, ctx);
@@ -296,23 +297,35 @@ void   update_modele(Modele *m, int *ctx, int cible) {
     // deltas des couches cachées (les poids n'ont pas encore changé)
     for (int l = L-2; l >= 0; l--) {
         Couche *cur = net->Layers[l], *next = net->Layers[l+1];
+        float *dl = m->delta[l];
+        for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] = 0.0f;
+        for (int k = 0; k < next->nb_neuronnes; k++) {
+            const float dk = m->delta[l+1][k];
+            const float *w = next->poids[k];
+            for (int j = 0; j < cur->nb_neuronnes; j++) dl[j] += w[j] * dk;
+        }
         for (int j = 0; j < cur->nb_neuronnes; j++) {
-            float s = 0;
-            for (int k = 0; k < next->nb_neuronnes; k++)
-                s += next->poids[k][j] * m->delta[l+1][k];
             float a = m->a[l][j];
-            m->delta[l][j] = s * (1.0f - a * a);        // dérivée de tanh
+            dl[j] *= 1.0f - a * a;
         }
     }
-    
-    
-    // gradient par rapport à l'entrée : AVANT de modifier les poids de la couche 0
+
     Couche *c0 = net->Layers[0];
-    for (int i = 0; i < c0->dim; i++) {
-        float s = 0;
-        for (int j = 0; j < c0->nb_neuronnes; j++) s += c0->poids[j][i] * m->delta[0][j];
-        m->dx[i] = s;
+    for (int i = 0; i < c0->dim; i++) m->dx[i] = 0.0f;
+    for (int j = 0; j < c0->nb_neuronnes; j++) {
+        const float dj = m->delta[0][j];
+        const float *w = c0->poids[j];
+        for (int i = 0; i < c0->dim; i++) m->dx[i] += w[i] * dj;
     }
+    
+    
+    // // gradient par rapport à l'entrée : AVANT de modifier les poids de la couche 0
+    // Couche *c0 = net->Layers[0];
+    // for (int i = 0; i < c0->dim; i++) {
+    //     float s = 0;
+    //     for (int j = 0; j < c0->nb_neuronnes; j++) s += c0->poids[j][i] * m->delta[0][j];
+    //     m->dx[i] = s;
+    // }
 
     // poids et biais de toutes les couches
     for (int l = 0; l < L; l++) {
@@ -382,7 +395,7 @@ void train_modele(Modele *m, const Texte *train, const Texte *val, int epoques, 
             int tmp = pos[i]; pos[i] = pos[j]; pos[j] = tmp;
         }
         for (int i = 0; i < ni; i++, step++) {
-            lr = lr_scale * taux0 / (1.0f + 3.0f * (float)step / (float)total);
+            lr = lr_scale * taux0 * (0.02f + 0.98f * 0.5f * (1.0f + cosf(3.14159265f * (float)step / (float)total)));
             for (int l = 0; l < m->net->nb_layer; l++) m->net->Layers[l]->taux = lr;
 
             int t = pos[i];
