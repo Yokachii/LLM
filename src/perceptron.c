@@ -242,10 +242,13 @@ void generer(Modele *m, int longueur, float temperature, const int *amorce){
     // Création du ctx initial
     for (int i = 0; i < N; i++) { ctx[i] = amorce[i]; putchar(m->voc->dic_inv[ctx[i]]); }
 
+    
+
     for (int s = 0; s < longueur; s++) {
         float *p = forward_modele(m, ctx);
         double somme = 0;
         for (int k = 0; k < V; k++) { q[k] = pow(p[k], 1.0 / temperature); somme += q[k]; }
+        
         double r = ((double)rand() / RAND_MAX) * somme, cumul = 0;
         int c = V - 1;
         for (int k = 0; k < V; k++) { cumul += q[k]; if (r <= cumul) { c = k; break; } }

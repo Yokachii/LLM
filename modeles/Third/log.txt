@@ -10,3 +10,284 @@
 
 02/12/2026 16:09:02/:epoque 0 / 1 ; i : 861984 / 2873282 ; lr=0.00284 perte train=1.8322 val=1.8234 perplexite val=6.19 ; best=1.8228 []
 
+02/12/2026 16:47:09/:epoque 0 / 2 ; i : 127701 / 2554025 ; lr=0.00200 perte train=1.7532 val=1.7512 perplexite val=5.76 ; best=1.7512 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 06:06:44/:epoque 0 / 2 ; i : 255402 / 2554025 ; lr=0.00199 perte train=1.7235 val=1.7313 perplexite val=5.65 ; best=1.7313 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 13:52:25/:epoque 0 / 2 ; i : 383103 / 2554025 ; lr=0.00199 perte train=1.7021 val=1.7089 perplexite val=5.52 ; best=1.7089 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:00:41/:epoque 0 / 2 ; i : 510804 / 2554025 ; lr=0.00198 perte train=1.6655 val=1.6791 perplexite val=5.36 ; best=1.6791 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:09:08/:epoque 0 / 2 ; i : 638505 / 2554025 ; lr=0.00197 perte train=1.6582 val=1.6708 perplexite val=5.32 ; best=1.6708 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:17:48/:epoque 0 / 2 ; i : 766206 / 2554025 ; lr=0.00195 perte train=1.6454 val=1.6623 perplexite val=5.27 ; best=1.6623 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:26:30/:epoque 0 / 2 ; i : 893907 / 2554025 ; lr=0.00193 perte train=1.6440 val=1.6624 perplexite val=5.27 ; best=1.6623 []
+
+03/12/2026 14:34:57/:epoque 0 / 2 ; i : 1021608 / 2554025 ; lr=0.00192 perte train=1.6160 val=1.6352 perplexite val=5.13 ; best=1.6352 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:43:11/:epoque 0 / 2 ; i : 1149309 / 2554025 ; lr=0.00189 perte train=1.5854 val=1.6167 perplexite val=5.04 ; best=1.6167 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 14:51:32/:epoque 0 / 2 ; i : 1277010 / 2554025 ; lr=0.00187 perte train=1.5729 val=1.6010 perplexite val=4.96 ; best=1.6010 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:00:12/:epoque 0 / 2 ; i : 1404711 / 2554025 ; lr=0.00184 perte train=1.5555 val=1.5918 perplexite val=4.91 ; best=1.5918 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:08:49/:epoque 0 / 2 ; i : 1532412 / 2554025 ; lr=0.00181 perte train=1.5555 val=1.5933 perplexite val=4.92 ; best=1.5918 []
+
+03/12/2026 15:17:28/:epoque 0 / 2 ; i : 1660113 / 2554025 ; lr=0.00178 perte train=1.5200 val=1.5691 perplexite val=4.80 ; best=1.5691 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:26:04/:epoque 0 / 2 ; i : 1787814 / 2554025 ; lr=0.00175 perte train=1.5304 val=1.5688 perplexite val=4.80 ; best=1.5688 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:34:40/:epoque 0 / 2 ; i : 1915515 / 2554025 ; lr=0.00171 perte train=1.5061 val=1.5488 perplexite val=4.71 ; best=1.5488 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:43:15/:epoque 0 / 2 ; i : 2043216 / 2554025 ; lr=0.00168 perte train=1.4851 val=1.5318 perplexite val=4.63 ; best=1.5318 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 15:51:50/:epoque 0 / 2 ; i : 2170917 / 2554025 ; lr=0.00164 perte train=1.4812 val=1.5311 perplexite val=4.62 ; best=1.5311 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 16:00:25/:epoque 0 / 2 ; i : 2298618 / 2554025 ; lr=0.00160 perte train=1.4636 val=1.5216 perplexite val=4.58 ; best=1.5216 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 16:09:00/:epoque 0 / 2 ; i : 2426319 / 2554025 ; lr=0.00155 perte train=1.4530 val=1.5088 perplexite val=4.52 ; best=1.5088 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 16:17:36/:epoque 0 / 2 ; i : 2554020 / 2554025 ; lr=0.00151 perte train=1.4433 val=1.5022 perplexite val=4.49 ; best=1.5022 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 16:20:26/:epoque 0 / 2 ; i : 2554025 / 2554025 ; lr=0.00151 perte train=1.4443 val=1.5030 perplexite val=4.50 ; best=1.5022 []
+
+03/12/2026 17:08:28/:epoque 0 / 2 ; lr=0.0015 perte train=1.4432 val=1.5100 perplexite val=4.53
+
+
+ qu'à blanchir
+Chapitre V Nuit comme lingue, et l'autre et
+au religieuse, et le vieux figure de là la forte.
+
+Il n'y a pas de dire l'avaie.
+
+Il était point près de l'air de reine et qu'une remeur de regard de ces courant de la rue Saint-Perrive.
+
+--Au moins en peut-être de cette mille regarda et lui appelle.
+
+Il fut la feu, le passait les contrait le plusieur, et le religieux. Il y a le rebelle,
+la briole,
+et la révolution de la rue Saint-Cosette.
+
+Ceux bien de la rue de l'avait pas religer de la porte de la rue de la me
+03/12/2026 17:21:57/:epoque 1 / 2 ; i : 127701 / 2554025 ; lr=0.00200 perte train=1.4765 val=1.5409 perplexite val=4.67 ; best=1.5030 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+03/12/2026 17:30:09/:epoque 1 / 2 ; i : 255402 / 2554025 ; lr=0.00140 perte train=1.4213 val=1.4917 perplexite val=4.44 ; best=1.4917 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 17:38:32/:epoque 1 / 2 ; i : 383103 / 2554025 ; lr=0.00139 perte train=1.4245 val=1.4999 perplexite val=4.48 ; best=1.4917 []
+
+03/12/2026 17:54:40/:epoque 1 / 2 ; i : 510804 / 2554025 ; lr=0.00139 perte train=1.3996 val=1.4736 perplexite val=4.37 ; best=1.4736 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 18:04:19/:epoque 1 / 2 ; i : 638505 / 2554025 ; lr=0.00138 perte train=1.4015 val=1.4818 perplexite val=4.40 ; best=1.4736 []
+
+03/12/2026 18:19:37/:epoque 1 / 2 ; i : 766206 / 2554025 ; lr=0.00137 perte train=1.3913 val=1.4666 perplexite val=4.33 ; best=1.4666 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 19:28:20/:epoque 1 / 2 ; i : 893907 / 2554025 ; lr=0.00135 perte train=1.3929 val=1.4729 perplexite val=4.36 ; best=1.4666 []
+
+03/12/2026 20:59:26/:epoque 1 / 2 ; i : 1021608 / 2554025 ; lr=0.00134 perte train=1.3893 val=1.4736 perplexite val=4.36 ; best=1.4666 []
+
+03/12/2026 21:07:41/:epoque 1 / 2 ; i : 1149309 / 2554025 ; lr=0.00133 perte train=1.3710 val=1.4559 perplexite val=4.29 ; best=1.4559 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 21:15:52/:epoque 1 / 2 ; i : 1277010 / 2554025 ; lr=0.00131 perte train=1.3693 val=1.4569 perplexite val=4.29 ; best=1.4559 []
+
+03/12/2026 21:24:17/:epoque 1 / 2 ; i : 1404711 / 2554025 ; lr=0.00129 perte train=1.3812 val=1.4670 perplexite val=4.34 ; best=1.4559 []
+
+03/12/2026 21:32:51/:epoque 1 / 2 ; i : 1532412 / 2554025 ; lr=0.00127 perte train=1.3584 val=1.4514 perplexite val=4.27 ; best=1.4514 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 21:41:27/:epoque 1 / 2 ; i : 1660113 / 2554025 ; lr=0.00125 perte train=1.3345 val=1.4286 perplexite val=4.17 ; best=1.4286 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 21:50:00/:epoque 1 / 2 ; i : 1787814 / 2554025 ; lr=0.00122 perte train=1.3468 val=1.4506 perplexite val=4.27 ; best=1.4286 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+03/12/2026 21:58:34/:epoque 1 / 2 ; i : 1915515 / 2554025 ; lr=0.00084 perte train=1.3048 val=1.4039 perplexite val=4.07 ; best=1.4039 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 22:07:07/:epoque 1 / 2 ; i : 2043216 / 2554025 ; lr=0.00082 perte train=1.2915 val=1.3934 perplexite val=4.03 ; best=1.3934 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 22:15:39/:epoque 1 / 2 ; i : 2170917 / 2554025 ; lr=0.00080 perte train=1.2887 val=1.3967 perplexite val=4.04 ; best=1.3934 []
+
+03/12/2026 22:24:14/:epoque 1 / 2 ; i : 2298618 / 2554025 ; lr=0.00078 perte train=1.2829 val=1.3917 perplexite val=4.02 ; best=1.3917 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 22:32:48/:epoque 1 / 2 ; i : 2426319 / 2554025 ; lr=0.00076 perte train=1.2690 val=1.3812 perplexite val=3.98 ; best=1.3812 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 22:41:21/:epoque 1 / 2 ; i : 2554020 / 2554025 ; lr=0.00074 perte train=1.2641 val=1.3788 perplexite val=3.97 ; best=1.3788 [NOUVEAU MEILLEUR -> best.txt]
+
+03/12/2026 22:44:11/:epoque 1 / 2 ; i : 2554025 / 2554025 ; lr=0.00074 perte train=1.2646 val=1.3792 perplexite val=3.97 ; best=1.3788 []
+
+03/12/2026 23:31:09/:epoque 1 / 2 ; lr=0.0007 perte train=1.2645 val=1.3840 perplexite val=3.99
+
+
+ qu'à blanchir
+Chapitre V Nuit l'expressement des
+désespéré de surpris de s'extrémité. Le déplaient de la plus de Cosette, le plus de reprit sous les grands son charrons de la tête, c'est si présentaient de la place de combattant de ces grand-père, et le regard de charbons de la reste, et d'en appelait à son enfant si bon enfant de la porte de l'abîme de la conserverait de la reste sur de ces marche et au pressait dessus de comme elle avait de l'examinait ce faire et désespéré de la peine et regarda Marius. Un m
+03/12/2026 23:40:39/:epoque 2 / 2 ; i : 127701 / 2554025 ; lr=0.00200 perte train=1.4039 val=1.5182 perplexite val=4.56 ; best=1.3792 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+03/12/2026 23:49:17/:epoque 2 / 2 ; i : 255402 / 2554025 ; lr=0.00140 perte train=1.3230 val=1.4417 perplexite val=4.23 ; best=1.3792 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+03/12/2026 23:57:54/:epoque 2 / 2 ; i : 383103 / 2554025 ; lr=0.00097 perte train=1.2813 val=1.4082 perplexite val=4.09 ; best=1.3792 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 00:06:30/:epoque 2 / 2 ; i : 510804 / 2554025 ; lr=0.00068 perte train=1.2506 val=1.3773 perplexite val=3.96 ; best=1.3773 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 00:15:06/:epoque 2 / 2 ; i : 638505 / 2554025 ; lr=0.00067 perte train=1.2464 val=1.3791 perplexite val=3.97 ; best=1.3773 []
+
+04/12/2026 00:23:42/:epoque 2 / 2 ; i : 766206 / 2554025 ; lr=0.00067 perte train=1.2423 val=1.3768 perplexite val=3.96 ; best=1.3768 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 00:32:17/:epoque 2 / 2 ; i : 893907 / 2554025 ; lr=0.00066 perte train=1.2381 val=1.3780 perplexite val=3.97 ; best=1.3768 []
+
+04/12/2026 00:40:53/:epoque 2 / 2 ; i : 1021608 / 2554025 ; lr=0.00066 perte train=1.2293 val=1.3726 perplexite val=3.95 ; best=1.3726 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 00:49:29/:epoque 2 / 2 ; i : 1149309 / 2554025 ; lr=0.00065 perte train=1.2258 val=1.3691 perplexite val=3.93 ; best=1.3691 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 00:58:05/:epoque 2 / 2 ; i : 1277010 / 2554025 ; lr=0.00064 perte train=1.2305 val=1.3782 perplexite val=3.97 ; best=1.3691 []
+
+04/12/2026 01:06:41/:epoque 2 / 2 ; i : 1404711 / 2554025 ; lr=0.00063 perte train=1.2168 val=1.3669 perplexite val=3.92 ; best=1.3669 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 01:15:16/:epoque 2 / 2 ; i : 1532412 / 2554025 ; lr=0.00062 perte train=1.2210 val=1.3718 perplexite val=3.94 ; best=1.3669 []
+
+04/12/2026 01:23:52/:epoque 2 / 2 ; i : 1660113 / 2554025 ; lr=0.00061 perte train=1.2152 val=1.3652 perplexite val=3.92 ; best=1.3652 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 01:32:33/:epoque 2 / 2 ; i : 1787814 / 2554025 ; lr=0.00060 perte train=1.2103 val=1.3640 perplexite val=3.91 ; best=1.3640 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 01:41:09/:epoque 2 / 2 ; i : 1915515 / 2554025 ; lr=0.00059 perte train=1.2094 val=1.3652 perplexite val=3.92 ; best=1.3640 []
+
+04/12/2026 01:49:45/:epoque 2 / 2 ; i : 2043216 / 2554025 ; lr=0.00057 perte train=1.1991 val=1.3573 perplexite val=3.89 ; best=1.3573 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 01:58:22/:epoque 2 / 2 ; i : 2170917 / 2554025 ; lr=0.00056 perte train=1.1972 val=1.3563 perplexite val=3.88 ; best=1.3563 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 02:06:58/:epoque 2 / 2 ; i : 2298618 / 2554025 ; lr=0.00055 perte train=1.1907 val=1.3583 perplexite val=3.89 ; best=1.3563 []
+
+04/12/2026 02:15:34/:epoque 2 / 2 ; i : 2426319 / 2554025 ; lr=0.00053 perte train=1.1860 val=1.3493 perplexite val=3.85 ; best=1.3493 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 02:24:10/:epoque 2 / 2 ; i : 2554020 / 2554025 ; lr=0.00052 perte train=1.1837 val=1.3530 perplexite val=3.87 ; best=1.3493 []
+
+04/12/2026 02:27:00/:epoque 2 / 2 ; i : 2554025 / 2554025 ; lr=0.00052 perte train=1.1833 val=1.3526 perplexite val=3.87 ; best=1.3493 []
+
+04/12/2026 03:14:09/:epoque 2 / 2 ; lr=0.0005 perte train=1.1830 val=1.3588 perplexite val=3.89
+
+
+ qu'à blanchir
+Chapitre V Nuit cette pris la plante de Bapristes du matin de la grande
+comme le porte d'une fille de son père avec la maison de l'autre un manière de la
+place de la rue de la Chastration du banc, comme comme on lieu de cette maison de l'Alouette. Le monde en sait pas de cette chose qui venait de son arrivée au monsieur le
+maire, l'autre sur la fait au mot.
+
+C'était une fille de son père. On entendit la vieille lui parlait à la fois par la lumière de l'argot à l'arrière. M. Madeleine n'a pas peur être
+04/12/2026 07:37:11/:epoque 4 / 8 ; i : 127701 / 2554025 ; lr=0.00050 perte train=1.1802 val=1.3580 perplexite val=3.89 ; best=1.3493 []
+
+04/12/2026 07:45:44/:epoque 4 / 8 ; i : 255402 / 2554025 ; lr=0.00050 perte train=1.1731 val=1.3550 perplexite val=3.88 ; best=1.3493 []
+
+04/12/2026 07:54:10/:epoque 4 / 8 ; i : 383103 / 2554025 ; lr=0.00050 perte train=1.1753 val=1.3580 perplexite val=3.89 ; best=1.3493 [plateau -> lr reduit]
+
+04/12/2026 08:02:25/:epoque 4 / 8 ; i : 510804 / 2554025 ; lr=0.00025 perte train=1.1486 val=1.3345 perplexite val=3.80 ; best=1.3345 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 08:10:46/:epoque 4 / 8 ; i : 638505 / 2554025 ; lr=0.00025 perte train=1.1461 val=1.3357 perplexite val=3.80 ; best=1.3345 []
+
+04/12/2026 08:19:23/:epoque 4 / 8 ; i : 766206 / 2554025 ; lr=0.00025 perte train=1.1426 val=1.3356 perplexite val=3.80 ; best=1.3345 []
+
+04/12/2026 08:27:58/:epoque 4 / 8 ; i : 893907 / 2554025 ; lr=0.00025 perte train=1.1374 val=1.3333 perplexite val=3.79 ; best=1.3333 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 08:36:33/:epoque 4 / 8 ; i : 1021608 / 2554025 ; lr=0.00025 perte train=1.1370 val=1.3366 perplexite val=3.81 ; best=1.3333 []
+
+04/12/2026 08:45:15/:epoque 4 / 8 ; i : 1149309 / 2554025 ; lr=0.00025 perte train=1.1337 val=1.3346 perplexite val=3.80 ; best=1.3333 []
+
+04/12/2026 08:53:47/:epoque 4 / 8 ; i : 1277010 / 2554025 ; lr=0.00024 perte train=1.1278 val=1.3301 perplexite val=3.78 ; best=1.3301 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 09:02:01/:epoque 4 / 8 ; i : 1404711 / 2554025 ; lr=0.00024 perte train=1.1252 val=1.3326 perplexite val=3.79 ; best=1.3301 []
+
+04/12/2026 09:10:18/:epoque 4 / 8 ; i : 1532412 / 2554025 ; lr=0.00024 perte train=1.1243 val=1.3308 perplexite val=3.78 ; best=1.3301 []
+
+04/12/2026 09:18:52/:epoque 4 / 8 ; i : 1660113 / 2554025 ; lr=0.00024 perte train=1.1191 val=1.3307 perplexite val=3.78 ; best=1.3301 [plateau -> lr reduit]
+
+04/12/2026 09:27:27/:epoque 4 / 8 ; i : 1787814 / 2554025 ; lr=0.00012 perte train=1.1100 val=1.3233 perplexite val=3.76 ; best=1.3233 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 09:36:02/:epoque 4 / 8 ; i : 1915515 / 2554025 ; lr=0.00012 perte train=1.1077 val=1.3225 perplexite val=3.75 ; best=1.3225 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 09:44:38/:epoque 4 / 8 ; i : 2043216 / 2554025 ; lr=0.00012 perte train=1.1045 val=1.3198 perplexite val=3.74 ; best=1.3198 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 09:53:03/:epoque 4 / 8 ; i : 2170917 / 2554025 ; lr=0.00012 perte train=1.1016 val=1.3212 perplexite val=3.75 ; best=1.3198 []
+
+04/12/2026 10:01:17/:epoque 4 / 8 ; i : 2298618 / 2554025 ; lr=0.00012 perte train=1.1004 val=1.3224 perplexite val=3.75 ; best=1.3198 []
+
+04/12/2026 10:09:41/:epoque 4 / 8 ; i : 2426319 / 2554025 ; lr=0.00011 perte train=1.0979 val=1.3216 perplexite val=3.75 ; best=1.3198 [plateau -> lr reduit]
+
+04/12/2026 10:18:16/:epoque 4 / 8 ; i : 2554020 / 2554025 ; lr=0.00006 perte train=1.0938 val=1.3170 perplexite val=3.73 ; best=1.3170 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 10:21:10/:epoque 4 / 8 ; i : 2554025 / 2554025 ; lr=0.00006 perte train=1.0938 val=1.3170 perplexite val=3.73 ; best=1.3170 [NOUVEAU MEILLEUR -> best.txt]
+
+04/12/2026 11:07:28/:epoque 4 / 8 ; lr=0.0001 perte train=1.0937 val=1.3227 perplexite val=3.75
+
+
+ qu'à blanchir
+Chapitre V Nuit cents filles
+avaient me dissiper les barrières, les plaignait
+dans cette avec leur avait fait à la personne ne mettre de la compassion de ces hommes de la
+conduire que les autres et lui disait le grand bâton, comme si elle ne payé sur le grand mille contre les faits comme des Babet, le promena que sa bougie et se fait de son père,
+pas moins des mains de la mère que je vous disparut le même peut sous les fours de l'autre côté de la porte d'une voix qui respirait sans dire de la loi de la
+04/12/2026 11:17:05/:epoque 5 / 8 ; i : 127701 / 2554025 ; lr=0.00050 perte train=1.1390 val=1.3529 perplexite val=3.87 ; best=1.3170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 11:25:44/:epoque 5 / 8 ; i : 255402 / 2554025 ; lr=0.00035 perte train=1.1204 val=1.3489 perplexite val=3.85 ; best=1.3170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 11:34:25/:epoque 5 / 8 ; i : 383103 / 2554025 ; lr=0.00024 perte train=1.1091 val=1.3381 perplexite val=3.81 ; best=1.3170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 11:43:05/:epoque 5 / 8 ; i : 510804 / 2554025 ; lr=0.00017 perte train=1.1007 val=1.3297 perplexite val=3.78 ; best=1.3170 []
+
+04/12/2026 11:51:46/:epoque 5 / 8 ; i : 638505 / 2554025 ; lr=0.00017 perte train=1.1016 val=1.3336 perplexite val=3.79 ; best=1.3170 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 12:00:28/:epoque 5 / 8 ; i : 766206 / 2554025 ; lr=0.00012 perte train=1.0971 val=1.3254 perplexite val=3.76 ; best=1.3170 []
+
+04/12/2026 12:09:09/:epoque 5 / 8 ; i : 893907 / 2554025 ; lr=0.00012 perte train=1.0966 val=1.3266 perplexite val=3.77 ; best=1.3170 []
+
+04/12/2026 12:17:51/:epoque 5 / 8 ; i : 1021608 / 2554025 ; lr=0.00012 perte train=1.0946 val=1.3282 perplexite val=3.77 ; best=1.3170 [plateau -> lr reduit]
+
+04/12/2026 12:26:28/:epoque 5 / 8 ; i : 1149309 / 2554025 ; lr=0.00006 perte train=1.0892 val=1.3248 perplexite val=3.76 ; best=1.3170 []
+
+04/12/2026 12:34:43/:epoque 5 / 8 ; i : 1277010 / 2554025 ; lr=0.00006 perte train=1.0880 val=1.3243 perplexite val=3.76 ; best=1.3170 []
+
+04/12/2026 12:43:00/:epoque 5 / 8 ; i : 1404711 / 2554025 ; lr=0.00006 perte train=1.0868 val=1.3260 perplexite val=3.77 ; best=1.3170 [plateau -> lr reduit]
+
+04/12/2026 12:51:41/:epoque 5 / 8 ; i : 1532412 / 2554025 ; lr=0.00003 perte train=1.0849 val=1.3248 perplexite val=3.76 ; best=1.3170 []
+
+04/12/2026 13:00:22/:epoque 5 / 8 ; i : 1660113 / 2554025 ; lr=0.00003 perte train=1.0838 val=1.3249 perplexite val=3.76 ; best=1.3170 []
+
+04/12/2026 13:09:04/:epoque 5 / 8 ; i : 1787814 / 2554025 ; lr=0.00003 perte train=1.0827 val=1.3221 perplexite val=3.75 ; best=1.3170 [plateau -> lr reduit]
+
+04/12/2026 13:17:47/:epoque 5 / 8 ; i : 1915515 / 2554025 ; lr=0.00001 perte train=1.0821 val=1.3218 perplexite val=3.75 ; best=1.3170 []
+
+04/12/2026 13:26:31/:epoque 5 / 8 ; i : 2043216 / 2554025 ; lr=0.00001 perte train=1.0816 val=1.3217 perplexite val=3.75 ; best=1.3170 []
+
+04/12/2026 13:35:16/:epoque 5 / 8 ; i : 2170917 / 2554025 ; lr=0.00001 perte train=1.0812 val=1.3210 perplexite val=3.75 ; best=1.3170 [plateau -> lr reduit]
+
+04/12/2026 13:43:59/:epoque 5 / 8 ; i : 2298618 / 2554025 ; lr=0.00001 perte train=1.0807 val=1.3207 perplexite val=3.75 ; best=1.3170 []
+
+04/12/2026 13:52:43/:epoque 5 / 8 ; i : 2426319 / 2554025 ; lr=0.00001 perte train=1.0805 val=1.3207 perplexite val=3.75 ; best=1.3170 []
+
+04/12/2026 14:01:27/:epoque 5 / 8 ; i : 2554020 / 2554025 ; lr=0.00001 perte train=1.0804 val=1.3204 perplexite val=3.74 ; best=1.3170 [plateau -> lr reduit]
+
+04/12/2026 14:04:20/:epoque 5 / 8 ; i : 2554025 / 2554025 ; lr=0.00000 perte train=1.0804 val=1.3204 perplexite val=3.74 ; best=1.3170 []
+
+04/12/2026 14:52:12/:epoque 5 / 8 ; lr=0.0000 perte train=1.0802 val=1.3265 perplexite val=3.77
+
+
+ qu'à blanchir
+Chapitre V Nuit ne put à peu près besoin de pouvons dit entraînée de la révolution de disparaître de ses propres, on entrant d'un air de cette
+conclarte. Cette bonheur en parlant sans sa bouche le sabre de la porte que les comme le cheval et se remit à son esprit. Il s'approcha de la rue des Paroles.
+
+Les parler de son ami donne et défait apparaître avec un souffle de l'autre choisi le monde que de la porte de la rue de la Reignon de l'interrogat.
+
+--Eh bien, dit le médecin est ce qui était déserte 
+04/12/2026 15:01:56/:epoque 6 / 8 ; i : 127701 / 2554025 ; lr=0.00050 perte train=1.1366 val=1.3637 perplexite val=3.91 ; best=1.3204 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 15:10:42/:epoque 6 / 8 ; i : 255402 / 2554025 ; lr=0.00035 perte train=1.1206 val=1.3373 perplexite val=3.81 ; best=1.3204 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 15:19:29/:epoque 6 / 8 ; i : 383103 / 2554025 ; lr=0.00024 perte train=1.1112 val=1.3318 perplexite val=3.79 ; best=1.3204 []
+
+04/12/2026 15:28:15/:epoque 6 / 8 ; i : 510804 / 2554025 ; lr=0.00024 perte train=1.1098 val=1.3366 perplexite val=3.81 ; best=1.3204 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 15:37:02/:epoque 6 / 8 ; i : 638505 / 2554025 ; lr=0.00017 perte train=1.1004 val=1.3298 perplexite val=3.78 ; best=1.3204 []
+
+04/12/2026 15:45:48/:epoque 6 / 8 ; i : 766206 / 2554025 ; lr=0.00017 perte train=1.1000 val=1.3332 perplexite val=3.79 ; best=1.3204 []
+
+04/12/2026 15:54:35/:epoque 6 / 8 ; i : 893907 / 2554025 ; lr=0.00017 perte train=1.1004 val=1.3352 perplexite val=3.80 ; best=1.3204 [ROLLBACK -> retour au meilleur modele, lr reduit]
+
+04/12/2026 16:03:22/:epoque 6 / 8 ; i : 1021608 / 2554025 ; lr=0.00012 perte train=1.0951 val=1.3266 perplexite val=3.77 ; best=1.3204 []
+
+04/12/2026 16:12:13/:epoque 6 / 8 ; i : 1149309 / 2554025 ; lr=0.00012 perte train=1.0948 val=1.3287 perplexite val=3.78 ; best=1.3204 []
+
